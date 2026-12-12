@@ -1,6 +1,6 @@
 # AI ads agent workflows for Claude, ChatGPT and Cursor
 
-An AI ads agent workflow is a prompt you paste into an AI assistant that runs a real ad task: a report, a waste check, a competitor scan, a forecast or a campaign change. This repo has 55 of them. Each one works through the [Sprites MCP server](https://www.sprites.ai/mcp), a hosted ads MCP for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4 and Shopify. The prompts work in Claude, ChatGPT, Cursor, Codex, Gemini CLI and n8n.
+An AI ads agent workflow is a prompt you paste into an AI assistant that runs a real ad task: a report, a waste check, a competitor scan, a forecast, a campaign change or a finished video ad. This repo has 61 of them, including finished video ads with Director. Each one works through the [Sprites MCP server](https://www.sprites.ai/mcp), a hosted ads MCP for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4 and Shopify. The prompts work in Claude, ChatGPT, Cursor, Codex, Gemini CLI and n8n.
 
 Every change is an approval card. Sprites proposes it with the before and after, and you edit, approve or decline it. A declined card changes nothing.
 
@@ -77,6 +77,12 @@ You need a Sprites account with your ad accounts connected. Every plan starts wi
 | [How do I see what my competitors are running on Meta and Google](workflows/what-are-my-competitors-running-on-meta-and-google.md) | Competitor research | On request |
 | [How do I turn competitor hooks into new Meta ad concepts](workflows/meta-ad-concepts-from-competitor-hooks.md) | Competitor research | On request |
 | [How do I see who ChatGPT recommends and which pages it cites](workflows/find-which-pages-chatgpt-cites-for-my-category.md) | Competitor research | On request |
+| [How do I make AI UGC video ads for my Shopify store?](workflows/ugc-video-ads-for-shopify-store-with-ai.md) | Video ads | On request |
+| [How do I turn product photos into video ads for Instagram?](workflows/product-photos-to-video-ads-with-ai.md) | Video ads | On request |
+| [How do I make video ads from my own product footage and brand kit?](workflows/video-ads-from-my-own-footage-with-ai.md) | Video ads | On request |
+| [How do I make talking-head UGC video ads for a SaaS product?](workflows/talking-head-ugc-video-ads-for-saas.md) | Video ads | On request |
+| [How do I get fresh video ads every week without writing prompts?](workflows/weekly-video-ads-with-ai.md) | Video ads | Weekly |
+| [How do I make video ad hooks from what competitors run?](workflows/video-ad-hooks-from-competitor-ads.md) | Video ads | On request |
 
 ## Tips
 
